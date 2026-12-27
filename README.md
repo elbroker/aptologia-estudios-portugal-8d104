@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (2335 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (2336 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-8d104/
 
@@ -284,6 +284,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Almada (Portugal) vs Rio Grande (Brasil): Almada (Portugal) es 7,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-pt-vs-rio-grande-br.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-rio-grande-br> |
 | [Venta en Almada (Portugal) vs Rio Maior (Portugal): Almada (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-vs-rio-maior.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-vs-rio-maior> |
 | [Venta en Almada (Portugal) vs Roquetas de Mar (España): Almada (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-pt-vs-roquetas-de-mar-es.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-roquetas-de-mar-es> |
+| [Venta en Almada (Portugal) vs Rosario (Argentina): Almada (Portugal) es 5,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-pt-vs-rosario-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-rosario-ar> |
 | [Venta en Almada (Portugal) vs Saint-Jean-de-Monts (Francia): Almada (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-pt-vs-saint-jean-de-monts-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-saint-jean-de-monts-fr> |
 | [Venta en Almada (Portugal) vs Saint-Raphaël (Francia): Saint-Raphaël (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-pt-vs-saint-raphael-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-saint-raphael-fr> |
 | [Venta en Almada (Portugal) vs San Alberto (Argentina): Almada (Portugal) es 5,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-almada-pt-vs-san-alberto-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-almada-pt-vs-san-alberto-ar> |
