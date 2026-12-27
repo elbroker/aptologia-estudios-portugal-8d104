@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (2332 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (2333 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-8d104/
 
@@ -410,6 +410,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Amares (Portugal) vs Miramar (Argentina): Amares (Portugal) es 5,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-pt-vs-miramar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-pt-vs-miramar-ar> |
 | [Venta en Amares (Portugal) vs Nantes (Francia): Amares (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-pt-vs-nantes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-pt-vs-nantes-fr> |
 | [Venta en Amares (Portugal) vs Odemira (Portugal): Amares (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-vs-odemira.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-vs-odemira> |
+| [Venta en Amares (Portugal) vs Ovar (Portugal): Amares (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-vs-ovar.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-vs-ovar> |
 | [Venta en Amares (Portugal) vs Palencia (España): Amares (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-pt-vs-palencia-es.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-pt-vs-palencia-es> |
 | [Venta en Amares (Portugal) vs Pombal (Portugal): Amares (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-vs-pombal.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-vs-pombal> |
 | [Venta en Amares (Portugal) vs Presidente Perón (Argentina): Amares (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-amares-pt-vs-presidente-peron-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-amares-pt-vs-presidente-peron-ar> |
