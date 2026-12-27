@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (2333 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (2334 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-8d104/
 
@@ -2231,6 +2231,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Águeda (Portugal) vs Quito (Ecuador): Águeda (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-pt-vs-quito-ec.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-pt-vs-quito-ec> |
 | [Venta en Águeda (Portugal) vs Rouen (Francia): Águeda (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-pt-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-pt-vs-rouen-fr> |
 | [Venta en Águeda (Portugal) vs San Clemente (Argentina): Águeda (Portugal) es 6,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-pt-vs-san-clemente-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-pt-vs-san-clemente-ar> |
+| [Venta en Águeda (Portugal) vs San Pedro Tlaquepaque (México): Águeda (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-pt-vs-san-pedro-tlaquepaque-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-pt-vs-san-pedro-tlaquepaque-mx> |
 | [Venta en Águeda (Portugal) vs Santiago (República Dominicana): Águeda (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-pt-vs-santiago-do.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-pt-vs-santiago-do> |
 | [Venta en Águeda (Portugal) vs Santo André (Brasil): Águeda (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-pt-vs-santo-andre-br.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-pt-vs-santo-andre-br> |
 | [Venta en Águeda (Portugal) vs Santo Tirso (Portugal): Santo Tirso (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-agueda-vs-santo-tirso.html) | <https://www.aptologia.com/estudios/comparar-venta-agueda-vs-santo-tirso> |
