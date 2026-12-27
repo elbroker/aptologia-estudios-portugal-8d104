@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (2331 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (2332 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-8d104/
 
@@ -222,6 +222,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Alenquer (Portugal) vs Angers (Francia): Alenquer (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-pt-vs-angers-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-pt-vs-angers-fr> |
 | [Venta en Alenquer (Portugal) vs Arequipa (Perú): Alenquer (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-pt-vs-arequipa-pe.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-pt-vs-arequipa-pe> |
 | [Venta en Alenquer (Portugal) vs Bagé (Brasil): Alenquer (Portugal) es 7,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-pt-vs-bage-br.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-pt-vs-bage-br> |
+| [Venta en Alenquer (Portugal) vs Bahía Blanca (Argentina): Alenquer (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-pt-vs-bahia-blanca-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-pt-vs-bahia-blanca-ar> |
 | [Venta en Alenquer (Portugal) vs Baião (Portugal): Alenquer (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-vs-baiao.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-vs-baiao> |
 | [Venta en Alenquer (Portugal) vs Beja (Portugal): Alenquer (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-vs-beja.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-vs-beja> |
 | [Venta en Alenquer (Portugal) vs Braga (Portugal): Braga (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-alenquer-vs-braga.html) | <https://www.aptologia.com/estudios/comparar-venta-alenquer-vs-braga> |
