@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (2328 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (2329 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-8d104/
 
@@ -1960,6 +1960,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Peniche (Portugal) vs Pucón (Chile): Peniche (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-pt-vs-pucon-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-pt-vs-pucon-cl> |
 | [Venta en Peniche (Portugal) vs Puerto Varas (Chile): Peniche (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-pt-vs-puerto-varas-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-pt-vs-puerto-varas-cl> |
 | [Venta en Peniche (Portugal) vs Rio Maior (Portugal): Peniche (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-vs-rio-maior.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-vs-rio-maior> |
+| [Venta en Peniche (Portugal) vs Saanich (Canadá): Saanich (Canadá) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-pt-vs-saanich-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-pt-vs-saanich-ca> |
 | [Venta en Peniche (Portugal) vs Saint-Herblain (Francia): Peniche (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-pt-vs-saint-herblain-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-pt-vs-saint-herblain-fr> |
 | [Venta en Peniche (Portugal) vs San Bernardo (Argentina): Peniche (Portugal) es 8,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-pt-vs-san-bernardo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-pt-vs-san-bernardo-ar> |
 | [Venta en Peniche (Portugal) vs San Luis (Argentina): Peniche (Portugal) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-peniche-pt-vs-san-luis-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-peniche-pt-vs-san-luis-ar> |
