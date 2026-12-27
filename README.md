@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (2329 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (2330 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-8d104/
 
@@ -1278,6 +1278,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Funchal (Portugal) vs Lambaré (Paraguay): Funchal (Portugal) es 5,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-pt-vs-lambare-py.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-lambare-py> |
 | [Venta en Funchal (Portugal) vs Las Palmas de Gran Canaria (España): Funchal (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-pt-vs-las-palmas-de-gran-canaria-es.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-las-palmas-de-gran-canaria-es> |
 | [Venta en Funchal (Portugal) vs Lleida (España): Funchal (Portugal) es 3,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-pt-vs-lleida-es.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-lleida-es> |
+| [Venta en Funchal (Portugal) vs Moita (Portugal): Funchal (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-vs-moita.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-vs-moita> |
 | [Venta en Funchal (Portugal) vs Montauban (Francia): Funchal (Portugal) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-pt-vs-montauban-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-pt-vs-montauban-fr> |
 | [Venta en Funchal (Portugal) vs Olhão (Portugal): Funchal (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-vs-olhao.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-vs-olhao> |
 | [Venta en Funchal (Portugal) vs Oliveira do Bairro (Portugal): Funchal (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-8d104/comparar-venta-funchal-vs-oliveira-do-bairro.html) | <https://www.aptologia.com/estudios/comparar-venta-funchal-vs-oliveira-do-bairro> |
